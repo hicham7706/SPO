@@ -1,0 +1,44 @@
+<style>
+.info-icon {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background-color: #0078d4;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    cursor: pointer;
+    position: relative;
+    font-size: 14px;
+    line-height: 18px;
+}
+
+.info-icon:hover .tooltip {
+    visibility: visible;
+    opacity: 1;
+}
+
+.tooltip {
+    visibility: hidden;
+    opacity: 0;
+    width: 220px;
+    background-color: #333;
+    color: #fff;
+    text-align: left;
+    padding: 8px;
+    border-radius: 4px;
+    position: absolute;
+    z-index: 999;
+    top: 25px;
+    left: -10px;
+    transition: opacity 0.3s ease;
+}
+</style>
+
+<div class="info-icon">
+    i
+    <div class="tooltip">
+        This is the information that appears when you hover over the (i) icon.
+    </div>
+</div>
